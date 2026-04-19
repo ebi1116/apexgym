@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Fitness Club - Professional Gym & Training Studio</title>
+  <meta name="description" content="A professional gym website for Apex Fitness Club with programs, trainers, memberships, testimonials, and a contact form.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HERO SECTION -->
+  <header class="hero" id="home">
+    <!-- Navbar -->
+    <nav class="navbar">
+      <h1 class="logo">Apex Fitness</h1>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Content -->
+    <div class="hero-content fade-on-scroll">
+      <span class="hero-kicker">Strength. Conditioning. Recovery.</span>
+      <h1>Train with purpose. Leave stronger.</h1>
+      <p>Premium coaching, serious equipment, and structured programs for people who want measurable progress.</p>
+      <button onclick="document.querySelector('#pricing').scrollIntoView({behavior:'smooth'})">Book a Free Trial</button>
+    </div>
+    <a href="#about" class="scroll-arrow"><i class="fas fa-chevron-down"></i></a>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about fade-on-scroll">
+    <div class="container">
+      <h2>About Apex Fitness</h2>
+      <p class="section-subtitle">A polished training studio built for consistent strength, energy, and long-term results</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>Train inside a plan, not a crowd.</h3>
+          <p>Apex Fitness combines expert coaching, modern strength equipment, small group classes, and recovery support so every session has a clear purpose.</p>
+<ul>
+            <li>Small-group coaching</li>
+            <li>Personalized training plans</li>
+            <li>Nutrition guidance</li>
+            <li>Recovery and mobility zone</li>
+          </ul>
+        </div>
+        <div class="about-image" aria-label="Modern gym training floor"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS SECTION -->
+  <section id="programs" class="programs fade-on-scroll">
+    <div class="container">
+      <h2>Our Programs</h2>
+      <p class="section-subtitle">Choose from our wide range of fitness programs</p>
+      <div class="programs-grid">
+        <div class="program-card">
+          <i class="fas fa-dumbbell fa-3x"></i>
+          <h3>Strength Foundation</h3>
+          <p>Progressive lifting, technique work, and accessory training for sustainable strength</p>
+          <span>₹1,999/month</span>
+        </div>
+        <div class="program-card">
+          <i class="fas fa-heartbeat fa-3x"></i>
+          <h3>Conditioning Lab</h3>
+          <p>Intervals, sled work, rowing, and circuits designed to build work capacity</p>
+          <span>₹2,499/month</span>
+        </div>
+        <div class="program-card">
+          <i class="fas fa-users fa-3x"></i>
+          <h3>Group Training</h3>
+          <p>Coach-led classes capped for better feedback, energy, and accountability</p>
+          <span>₹3,499/month</span>
+        </div>
+        <div class="program-card">
+          <i class="fas fa-child fa-3x"></i>
+          <h3>Athletic Performance</h3>
+          <p>Speed, power, mobility, and return-to-sport support for athletes</p>
+          <span>₹4,999/month</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINERS SECTION -->
+  <section id="trainers" class="trainers fade-on-scroll">
+    <div class="container">
+      <h2>Meet Our Trainers</h2>
+      <p class="section-subtitle">Certified professionals dedicated to your success</p>
+      <div class="trainers-grid">
+        <div class="trainer-card">
+          <div class="trainer-image trainer-one"></div>
+          <h3>Marcus Hale</h3>
+          <p>Strength &amp; Powerlifting Coach</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+          </div>
+        </div>
+        <div class="trainer-card">
+          <div class="trainer-image trainer-two"></div>
+          <h3>Nina Kapoor</h3>
+          <p>Mobility &amp; Conditioning Specialist</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="trainer-card">
+          <div class="trainer-image trainer-three"></div>
+          <h3>Evan Ross</h3>
+          <p>Body Recomposition Coach</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE SECTION -->
+  <section id="schedule" class="schedule fade-on-scroll">
+    <div class="container">
+      <h2>Weekly Schedule</h2>
+      <p class="section-subtitle">High-energy classes with limited spots and focused coaching</p>
+      <div class="schedule-grid">
+        <div class="schedule-card">
+          <span>Mon</span>
+          <h3>Strength Lower</h3>
+          <p>6:00 AM &amp; 7:30 PM</p>
+        </div>
+        <div class="schedule-card">
+          <span>Tue</span>
+          <h3>Conditioning</h3>
+          <p>6:30 AM &amp; 6:30 PM</p>
+        </div>
+        <div class="schedule-card">
+          <span>Wed</span>
+          <h3>Strength Upper</h3>
+          <p>7:00 AM &amp; 7:00 PM</p>
+        </div>
+        <div class="schedule-card">
+          <span>Thu</span>
+          <h3>Mobility Flow</h3>
+          <p>8:00 AM &amp; 6:00 PM</p>
+        </div>
+        <div class="schedule-card">
+          <span>Fri</span>
+          <h3>Full Body</h3>
+          <p>6:00 AM &amp; 7:30 PM</p>
+        </div>
+        <div class="schedule-card">
+          <span>Sat</span>
+          <h3>Team Sweat</h3>
+          <p>8:30 AM &amp; 10:00 AM</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section id="pricing" class="pricing fade-on-scroll">
+    <div class="container">
+      <h2>Pricing Plans</h2>
+      <p class="section-subtitle">Choose the perfect plan for your fitness goals</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Basic</h3>
+          <div class="price">₹1,999<small>/month</small></div>
+          <ul>
+            <li>Open gym access</li>
+            <li>2 classes per week</li>
+            <li>Monthly progress check</li>
+          </ul>
+          <button class="cta-btn">Get Started</button>
+        </div>
+        <div class="price-card popular">
+          <div class="popular-badge">Most Popular</div>
+          <h3>Pro</h3>
+          <div class="price">₹3,499<small>/month</small></div>
+          <ul>
+            <li>Everything in Basic</li>
+            <li>Unlimited group classes</li>
+            <li>Custom training plan</li>
+            <li>Nutrition coaching</li>
+          </ul>
+          <button class="cta-btn">Get Started</button>
+        </div>
+        <div class="price-card">
+          <h3>Elite</h3>
+          <div class="price">₹5,999<small>/month</small></div>
+          <ul>
+            <li>All Pro Features</li>
+            <li>Private Sessions</li>
+            <li>Sauna &amp; Recovery</li>
+            <li>Body composition tracking</li>
+          </ul>
+          <button class="cta-btn">Get Started</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="testimonials fade-on-scroll">
+    <div class="container">
+      <h2>What Our Members Say</h2>
+      <p class="section-subtitle">Real results from real people</p>
+      <div class="testimonials-grid">
+        <div class="testimonial">
+          <p>"The coaches turned my workouts into a real plan. I added strength, moved better, and finally stayed consistent."</p>
+          <div class="author">
+            <i class="fas fa-user-circle fa-2x"></i>
+            <span>- Amelia R.</span>
+          </div>
+        </div>
+        <div class="testimonial">
+          <p>"Clean, focused, and never chaotic. The small group format makes every class feel personal."</p>
+          <div class="author">
+            <i class="fas fa-user-circle fa-2x"></i>
+            <span>- Mark T.</span>
+          </div>
+        </div>
+        <div class="testimonial">
+          <p>"I joined for conditioning and stayed for the accountability. The programming is excellent."</p>
+          <div class="author">
+            <i class="fas fa-user-circle fa-2x"></i>
+            <span>- Lisa M.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact fade-on-scroll">
+    <div class="container">
+      <h2>Get In Touch</h2>
+      <p class="section-subtitle">Ready to start your fitness journey? Contact us today</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-location-dot fa-2x"></i>
+            <p>Velachery<br>Chennai, Tamil Nadu</p>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone fa-2x"></i>
+            <p>9840563526</p>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope fa-2x"></i>
+            <p>hello@apexfitness.com</p>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <input type="text" id="name" placeholder="Your Name" required>
+          <input type="email" id="email" placeholder="Your Email" required>
+          <select id="goal" required>
+            <option value="">Choose Your Goal</option>
+            <option>Build Strength</option>
+            <option>Lose Fat</option>
+            <option>Improve Conditioning</option>
+            <option>Personal Training</option>
+          </select>
+          <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit">Send Message</button>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Apex Fitness Club. All rights reserved. | <a href="#">Privacy Policy</a></p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
